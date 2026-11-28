@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>StudyBuddy · Ubicación</title>
+<style>body{background:#05090c;color:#e8f0f3;font:16px system-ui;margin:0}main{max-width:430px;margin:auto;padding:32px 22px}header{color:#00d9ec;font-size:26px;letter-spacing:2px}h1{font-size:25px}button,input{box-sizing:border-box;width:100%;padding:14px;border-radius:10px;margin:8px 0;font:inherit}button{background:#00d9ec;border:0;color:#001317;font-weight:bold}button:disabled{opacity:.5}input{background:#152128;color:white;border:1px solid #41606b}dt{color:#91a5ae;margin-top:16px}dd{margin:4px 0}#result{padding:16px 0;color:#00d9ec}small{color:#91a5ae}</style>
+<main><header>StudyBuddy</header><h1>Configura tu ubicación</h1><p>Comparte la ubicación de este teléfono con tu StudyBuddy cercano. Solo se envía por Bluetooth y se guarda en su microSD.</p>
+<label>Nombre de ubicación (opcional)<input id="name" maxlength="40" placeholder="Mi ubicación"></label>
+<button id="share">Compartir mi ubicación</button><button id="retry" hidden>Volver a intentar</button>
+<dl><dt>Permiso de ubicación</dt><dd id="geo">Sin solicitar</dd><dt>Bluetooth</dt><dd id="bt">Sin solicitar</dd><dt>Conexión con StudyBuddy</dt><dd id="connection">Desconectado</dd><dt>Envío y almacenamiento</dt><dd id="phase">Pendiente</dd></dl><p id="result" role="status" aria-live="polite"></p>
+<small>Android con Chrome. Activa Bluetooth y ubicación. Acceso BLE sin clave: utiliza un entorno de confianza. No compatible inicialmente con iPhone. No se consulta ningún servicio de geocodificación.</small></main><script src="app.js"></script></html>
